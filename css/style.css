@@ -29,6 +29,10 @@
     color: #F1F0E0;
   }
 
+  .versionDescription{
+    font-weight: 600;
+  }
+
 @media (orientation: landscape) {
   header p {
     margin-top: 0.1rem;
@@ -70,9 +74,10 @@
     background-color: #F1F0E0;
   }
 
-  .gameplay-video {
-    max-width: 400px;
-    max-height: 900px;
+  .gameplayVideo {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
     border-radius: 12px;
     display: block;
   }
@@ -132,9 +137,10 @@
     background-color: #F1F0E0;
   }
 
-  .gameplay-video {
-    max-width: 200px;
-    max-height: 600px;
+  .gameplayVideo {
+    width: 100%;
+    max-width: 100px;
+    height: auto;
     border-radius: 12px;
     display: block;
   }
