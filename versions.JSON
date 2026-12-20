@@ -1,0 +1,9 @@
+[
+  {
+    "version": "0.1.0-beta.1",
+    "title": "Nastolky v0.1.0-beta.1",
+    "video": "assets/gameplay-0.1.0.mp4",
+    "downloadUrl": "https://github.com/NAZarelo/nastolky-site/releases/download/v0.1.0-beta.1/nastolky.0.1.0-beta.1.apk",
+    "description": "Перша тестова збірка з головним меню та базовим ігровим циклом режиму Alias."
+  }
+]
