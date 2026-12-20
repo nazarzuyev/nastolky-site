@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Mono+One&family=Rubik:ital,wght@0,300..900;1,300..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+  .rubik {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+  }
+
+
+  .rubik-mono-one-regular {
+    font-family: "Rubik Mono One", monospace;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+
+  body {
+    background-color: #FDFCF1;
+    color: #11005D;
+  }
+
+  header {
+    margin: 0.2rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #11005D;
+    color: #F1F0E0;
+  }
+
+@media (orientation: landscape) {
+  header p {
+    margin-top: 0.1rem;
+    margin-bottom: 1rem;
+    font-size: 2.75rem;
+  }
+
+  header a {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    font-size: 1.75rem;
+    color: #F1F0E0;
+  }
+
+  .navigation {
+    margin-top: 1rem;
+  }
+
+  .navigation a {
+    font-size: 1.2rem;
+    margin-right: 2rem;
+  }
+
+
+  .about {
+    float: left;
+    width: 50%;
+    margin: 1rem;
+  }
+
+
+  .currentVersion {
+    float: right;
+    width: 40%;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #F1F0E0;
+  }
+
+  .gameplay-video {
+    max-width: 400px;
+    max-height: 900px;
+    border-radius: 12px;
+    display: block;
+  }
+
+  .downloadButton {
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: #11005D;
+    color: #F1F0E0;
+  }
+
+
+  .games {
+    float: left;
+    width: 50%;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #F1F0E0;
+  }
+}
+
+
+@media (orientation: portrait) {
+  header p {
+    margin-top: 0.1rem;
+    margin-bottom: 1rem;
+    font-size: 2.75rem;
+  }
+
+  header a {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    font-size: 1.75rem;
+    color: #F1F0E0;
+  }
+
+  .navigation {
+    margin-top: 1rem;
+  }
+
+  .navigation a {
+    font-size: 1.2rem;
+    margin-right: 2rem;
+  }
+
+
+
+
+  .currentVersion {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #F1F0E0;
+  }
+
+  .gameplay-video {
+    max-width: 200px;
+    max-height: 600px;
+    border-radius: 12px;
+    display: block;
+  }
+
+  .downloadButton {
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: #11005D;
+    color: #F1F0E0;
+  }
+
+
+  .games {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: #F1F0E0;
+  }
+}
