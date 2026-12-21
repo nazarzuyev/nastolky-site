@@ -129,11 +129,8 @@
   .navigation a {
     font-size: 1.2rem;
     margin-right: 2rem;
-    text-decoration: underline #11005D solid 1px;
+    text-decoration: underline #F1F0E0 solid 1px;
   }
-
-
-
 
   .currentVersion {
     margin-top: 1rem;
