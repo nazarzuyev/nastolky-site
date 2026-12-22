@@ -135,6 +135,10 @@ header {
     margin: 1rem;
   }
 
+  .versionButtonsOpener{
+    display: none;
+  }
+
   .versionButtonsBlock {
     float: left;
     width: 35%;
