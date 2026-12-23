@@ -1,17 +1,9 @@
 [
     {
-        "version": "0.1.1-beta.1",
-        "title": "Nastolky v0.1.1-beta.1",
-        "video": "assets/videos/gameplay-0.1.0.mp4",
-        "downloadUrl": "https://github.com/nazarzuyev/nastolky-site/releases/download/v0.1.1-beta.1/nastolky.0.1.1-beta.1.apk",
-        "description": "Виправлено баг, коли не оновлювались дані раунду, при повторній грі. <3"
-    },
-    {
         "version": "0.1.0-beta.1",
         "title": "Nastolky v0.1.0-beta.1",
         "video": "assets/videos/gameplay-0.1.0.mp4",
         "downloadUrl": "https://github.com/nazarzuyev/nastolky-site/releases/download/v0.1.0-beta.1/nastolky.0.1.0-beta.1.apk",
         "description": "Перша публічна тестова збірка з головним меню та базовим ігровим циклом режиму Alias."
-    }
-    
+    }   
 ]

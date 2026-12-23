@@ -2,6 +2,8 @@ const versionButtonsBlock = document.querySelector('.versionButtonsBlock');
 const versionBlock = document.querySelector('.versionBlock');
 const versionButtonsOpener = document.querySelector('.versionButtonsOpener');
 
+const mediaQuery = window.matchMedia('(orientation: portrait)');
+
 
 fetch('versions.json')
   .then(response => response.json())
@@ -51,7 +53,7 @@ fetch('versions.json')
           window.open(data[i].downloadUrl, '_blank', 'noopener,noreferrer');
         }
 
-        if (versionButtonsOpener.style.display != 'none') {
+        if (mediaQuery.matches) {
           versionButtonsBlock.style.display = 'none'
         }
       })
